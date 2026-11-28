@@ -12,6 +12,13 @@ def zapisz_csv(nazwa_pliku, dane):
         writer.writeheader()
         writer.writerows(dane)
 
+def normalizacja(plik, plik_wyjsciowy):
+    dane = wczytaj_csv(plik)
+    dane_wyjsciowe = []
+    
+
+
+
 def main():
     zawartosc = wczytaj_csv('wyniki.csv')
     print(zawartosc)
