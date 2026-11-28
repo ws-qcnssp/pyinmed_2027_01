@@ -2,6 +2,8 @@
 # podawanej w kolejnych latach dla Polski, z podziałem na płeć
 import pandas as pd
 import matplotlib.pyplot as plt
+import numpy.polynomial.polynomial import polyfit
+
 
 df = pd.read_csv('life_exp.csv')
 # Dim1 - płeć - Male/Female
@@ -14,6 +16,9 @@ print(len(df_polska))
 
 df_m = df_polska.query('Dim1 == "Male"')
 df_k = df_polska.query('Dim1 == "Female"')
+
+
+
 
 plt.scatter(df_m['Period'], df_m['FactValueNumeric'], color='blue', label='mężczyźni')
 plt.scatter(df_k['Period'], df_k['FactValueNumeric'], color='red', label='kobiety')
