@@ -6,5 +6,5 @@ df = pd.read_csv('life_exp.csv')
 # Dim1 - płeć - Male/Female
 dff = df[['Indicator', 'Location', 'Period type', 'Period', 'Dim1', 'FactValueNumeric']]
 print(dff.head())
-df_polska = dff.query('Location == "Poland" & Indicator == "Life expectancy at birth (years)" & "Period type" = "Year"')
+df_polska = dff.query('Location == "Poland" & Indicator == "Life expectancy at birth (years)" & Period type = "Year"')
 print(df_polska.head())
