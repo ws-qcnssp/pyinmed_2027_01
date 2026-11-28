@@ -12,7 +12,7 @@ def wprowadzenie_danej():
         return podana_wartosc
     except ValueError as e:
         print("Nieprawidłowa wprowadzona wartość! Wprowadź liczbę")
-        exit()
+        return None
 
 def walidacja_wyniku(wartosc):
     if wartosc > 30:
@@ -37,3 +37,6 @@ def walidacja_wyniku(wartosc):
 
 
 wprowadzona_wartosc = wprowadzenie_danej()
+if wprowadzona_wartosc is None:
+    exit()
+walidacja_wyniku(wprowadzona_wartosc)
