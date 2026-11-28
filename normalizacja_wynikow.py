@@ -21,14 +21,19 @@ def normalizacja(plik, plik_wyjsciowy):
         wynik['nazwisko'] = rekord['nazwisko']
         wartosc = float(rekord['wynik'])
         jedn, poziom = walidacja_wyniku(wartosc, rekord['jednostka'])
-
-
-
+        wynik['poziom'] = poziom
+        if jedn == 'mmol/l':
+            wynik['glukoza_mmol'] = wartosc
+            wynik['glukoza_mg'] = zamien(wartosc, 'mg/dl')
+        else:
+            wynik['glukoza_mg'] = wartosc
+            wynik['glukoza_mmol'] = zamien(wartosc, 'mmol/l')
+        dane_wyjsciowe.append(wynik)
+    zapisz_csv(plik_wyjsciowy, dane_wyjsciowe)
 
 
 def main():
-    zawartosc = wczytaj_csv('wyniki.csv')
-    print(zawartosc)
+    normalizacja('wyniki.csv', 'wyniki_norm.csv')
 
 if __name__ == '__main__':
     main()
