@@ -35,6 +35,9 @@ def walidacja_wyniku(wartosc):
 
     return jedn, wynik
 
+
+
+
 def main():
     wprowadzona_wartosc = wprowadzenie_danej()
     if wprowadzona_wartosc is None:
