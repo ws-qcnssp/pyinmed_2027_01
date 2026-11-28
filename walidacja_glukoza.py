@@ -24,3 +24,11 @@ else:
 
 # print(f'{podana_wartosc}')
 # Użyj instrukcji warunkowych, aby wypisać: "<wartość> <jednostka> - " oraz "w normie"/"poniżej normy"/"powyżej normy"
+if podana_wartosc > gorna_granica:
+    wynik = 'powyżej normy'
+elif podana_wartosc >= dolna_granica:
+    wynik = 'w normie'
+else:
+    wynik = 'poniżej normy'
+
+print(f'{podana_wartosc} {jedn} - {wynik}')
