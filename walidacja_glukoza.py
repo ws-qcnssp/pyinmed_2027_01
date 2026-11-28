@@ -22,5 +22,5 @@ else:
     dolna_granica = 3.9
     gorna_granica = 5.6
 
-# print('')
+# print(f'{podana_wartosc}')
 # Użyj instrukcji warunkowych, aby wypisać: "<wartość> <jednostka> - " oraz "w normie"/"poniżej normy"/"powyżej normy"
