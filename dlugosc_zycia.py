@@ -2,3 +2,4 @@
 # podawanej w kolejnych latach dla Polski, z podziałem na płeć
 import pandas as pd
 
+df = pd.read_csv('life_exp.csv')
