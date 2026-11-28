@@ -15,7 +15,14 @@ def zapisz_csv(nazwa_pliku, dane):
 def normalizacja(plik, plik_wyjsciowy):
     dane = wczytaj_csv(plik)
     dane_wyjsciowe = []
-    
+    for rekord in dane:
+        wynik = {}
+        wynik['imie'] = rekord['imie']
+        wynik['nazwisko'] = rekord['nazwisko']
+        wartosc = float(rekord['wynik'])
+        jedn, poziom = walidacja_wyniku(wartosc, rekord['jednostka'])
+
+
 
 
 
