@@ -30,3 +30,5 @@ plt.plot(df_k['Period'], a_k * df_k['Period']**2 + b_k * df_k['Period'] + c_k, c
 plt.legend()
 plt.show()
 
+poly = Polynomial([c_m, b_m, a_m])
+pochodna = poly.deriv()
