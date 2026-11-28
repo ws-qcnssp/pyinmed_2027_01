@@ -16,3 +16,5 @@ df_m = df_polska.query('Dim1 == "Male"')
 df_k = df_polska.query('Dim1 == "Female"')
 
 plt.scatter(df_m['Period'], df_m['FactValueNumeric'])
+
+plt.show()
