@@ -35,7 +35,13 @@ def walidacja_wyniku(wartosc):
 
     return jedn, wynik
 
-
+# ZADANIE: Konwersja z jednej jednostki na drugą
+# met. przyjmuje wartosc wejsciowa i jednostke, do ktorej ma byc przeliczona
+# jesli jednostka nie jest poprawna, to powinien byc zwrocony komunikat o bledzie
+# 1 mol - 180,156 g
+# 1 mmol/L - 18,056 mg/dL
+# 5,53 mmol/L - 100 mg/dL
+# 3,87 mmol/L - 70 mg/dL
 
 
 def main():
