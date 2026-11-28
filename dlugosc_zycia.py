@@ -17,5 +17,5 @@ df_k = df_polska.query('Dim1 == "Female"')
 
 plt.scatter(df_m['Period'], df_m['FactValueNumeric'], color='blue', label='mężczyźni')
 plt.scatter(df_k['Period'], df_k['FactValueNumeric'], color='red', label='kobiety')
-
+plt.legend()
 plt.show()
