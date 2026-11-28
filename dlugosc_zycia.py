@@ -8,3 +8,4 @@ dff = df[['Indicator', 'Location', 'Period', 'Dim1', 'FactValueNumeric']]
 print(dff.head())
 df_polska = dff.query('Location == "Poland" & Indicator == "Life expectancy at birth (years)"')
 print(df_polska.head())
+print(df_polska.describe())
