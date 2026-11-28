@@ -3,3 +3,6 @@
 import pandas as pd
 
 df = pd.read_csv('life_exp.csv')
+# Dim1 - płeć - Male/Female
+dff = df[['Indicator', 'Location', 'Period type', 'Period', 'Dim1', 'FactValueNumeric']]
+print(dff.head())
