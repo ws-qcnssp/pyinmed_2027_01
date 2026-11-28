@@ -8,6 +8,7 @@ def wczytaj_csv(plik):
 
 def main():
     zawartosc = wczytaj_csv('wyniki.csv')
+    print(zawartosc)
 
 if __name__ == '__main__':
     main()
