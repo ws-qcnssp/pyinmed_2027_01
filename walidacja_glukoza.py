@@ -6,7 +6,10 @@
 
 podana_wartosc = input('Proszę podać wartość stężenia glukozy: ')
 print(podana_wartosc)
-podana_wartosc = float(podana_wartosc)
+try:
+    podana_wartosc = float(podana_wartosc)
+except ValueError as e:
+    print("Nieprawidłowa wprowadzona wartość! Wprowadź liczbę")
 # print(type(podana_wartosc))
 
 if podana_wartosc > 30:
