@@ -6,6 +6,12 @@ def wczytaj_csv(plik):
         reader = csv.DictReader(f)
         return list(reader)
 
+def zapisz_csv(nazwa_pliku, dane):
+    with open(nazwa_pliku, 'w', encoding='utf-8-sig') as f:
+        writer = csv.DictWriter(f,fieldnames=dane[0].keys())
+        writer.writeheader()
+        writer.writerows(dane)
+
 def main():
     zawartosc = wczytaj_csv('wyniki.csv')
     print(zawartosc)
