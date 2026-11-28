@@ -44,6 +44,7 @@ def walidacja_wyniku(wartosc):
 # 3,87 mmol/L - 70 mg/dL
 
 
+
 def main():
     wprowadzona_wartosc = wprowadzenie_danej()
     if wprowadzona_wartosc is None:
