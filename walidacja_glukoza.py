@@ -42,7 +42,8 @@ def walidacja_wyniku(wartosc):
 # 1 mmol/L - 18,056 mg/dL
 # 5,53 mmol/L - 100 mg/dL
 # 3,87 mmol/L - 70 mg/dL
-
+def zamien(wartosc, do_jednostki):
+    pass
 
 
 def main():
