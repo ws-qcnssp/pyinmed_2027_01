@@ -10,6 +10,7 @@ try:
     podana_wartosc = float(podana_wartosc)
 except ValueError as e:
     print("Nieprawidłowa wprowadzona wartość! Wprowadź liczbę")
+    exit()
 # print(type(podana_wartosc))
 
 if podana_wartosc > 30:
