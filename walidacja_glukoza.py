@@ -39,11 +39,15 @@ def walidacja_wyniku(wartosc):
 # met. przyjmuje wartosc wejsciowa i jednostke, do ktorej ma byc przeliczona
 # jesli jednostka nie jest poprawna, to powinien byc zwrocony komunikat o bledzie
 # 1 mol - 180,156 g
-# 1 mmol/L - 18,056 mg/dL
+# 1 mmol/L - 18,0156 mg/dL
 # 5,53 mmol/L - 100 mg/dL
 # 3,87 mmol/L - 70 mg/dL
 def zamien(wartosc, do_jednostki):
-    pass
+    # do_jednostki - przyjmuje "mmol/l" lub 'mg/dl'
+    if do_jednostki == 'mmol/l':
+        return wartosc / 18.0156
+    elif do_jednostki == 'mg/dl':
+        return wartosc * 18.0156
 
 
 def main():
