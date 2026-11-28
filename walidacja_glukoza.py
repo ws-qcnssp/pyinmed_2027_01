@@ -9,6 +9,7 @@ def wprowadzenie_danej():
     print(podana_wartosc)
     try:
         podana_wartosc = float(podana_wartosc)
+        return podana_wartosc
     except ValueError as e:
         print("Nieprawidłowa wprowadzona wartość! Wprowadź liczbę")
         exit()
@@ -33,3 +34,6 @@ def walidacja_wyniku(wartosc):
         wynik = 'poniżej normy'
 
     print(f'{wartosc} {jedn} - {wynik}')
+
+
+wprowadzona_wartosc = wprowadzenie_danej()
