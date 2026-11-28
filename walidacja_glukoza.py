@@ -41,3 +41,6 @@ def main():
         exit()
     jednostka, wynik_walidacji = walidacja_wyniku(wprowadzona_wartosc)
     print(f'{wprowadzona_wartosc} {jednostka} - {wynik_walidacji}')
+
+if __name__ == '__main__':
+    main()
