@@ -10,3 +10,6 @@ df_polska = dff.query('Location == "Poland" & Indicator == "Life expectancy at b
 print(df_polska.head())
 print(df_polska.describe())
 print(len(df_polska))
+
+df_m = df_polska.query('Dim1 == "Male"')
+df_k = df_polska.query('Dim1 == "Female"')
