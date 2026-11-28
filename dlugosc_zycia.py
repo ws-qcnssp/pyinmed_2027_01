@@ -32,3 +32,5 @@ plt.show()
 
 poly = Polynomial([c_m, b_m, a_m])
 pochodna = poly.deriv()
+ekstrema = pochodna.roots()
+print(f"Ekstremum dla mężczyzn: {ekstrema}")
