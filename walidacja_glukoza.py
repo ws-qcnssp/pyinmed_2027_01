@@ -48,6 +48,9 @@ def zamien(wartosc, do_jednostki):
         return wartosc / 18.0156
     elif do_jednostki == 'mg/dl':
         return wartosc * 18.0156
+    else:
+        print('Nieprawidłowa jednostka. Przyjmowane wartości: mmol/l lub mg/dl ')
+        return None
 
 
 def main():
