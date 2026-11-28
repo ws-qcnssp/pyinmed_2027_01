@@ -20,8 +20,10 @@ df_k = df_polska.query('Dim1 == "Female"')
 c_m, b_m, a_m = polyfit(df_m['Period'], df_m['FactValueNumeric'], 2)
 print(f'a: {a_m}, b: {b_m}, c: {c_m}')
 
-
 plt.scatter(df_m['Period'], df_m['FactValueNumeric'], color='blue', label='mężczyźni')
 plt.scatter(df_k['Period'], df_k['FactValueNumeric'], color='red', label='kobiety')
+
+plt.plot(df_m['Period'], a_m * df_m['Period']**2 + b_m * df_m['Period'] + c_m, color='blue')
+
 plt.legend()
 plt.show()
