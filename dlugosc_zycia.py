@@ -1,2 +1,2 @@
-# w oparciu o dane WHO, narysuj wykres oczekiwanej długości życia 
+# W oparciu o dane WHO, narysuj wykres oczekiwanej długości życia 
 # podawanej w kolejnych latach dla Polski, z podziałem na płeć
