@@ -14,7 +14,7 @@ def wprowadzenie_danej():
         print("Nieprawidłowa wprowadzona wartość! Wprowadź liczbę")
         return None
 
-def walidacja_wyniku(wartosc):
+def walidacja_wyniku(wartosc, jedn=''):
     if wartosc > 30:
         jedn = 'mg/dl'
         dolna_granica = 70
