@@ -13,8 +13,8 @@ def wprowadzenie_danej():
         print("Nieprawidłowa wprowadzona wartość! Wprowadź liczbę")
         exit()
 
-def walidacja_wyniku(podana_wartosc):
-    if podana_wartosc > 30:
+def walidacja_wyniku(wartosc):
+    if wartosc > 30:
         jedn = 'mg/dl'
         dolna_granica = 70
         gorna_granica = 100
@@ -25,11 +25,11 @@ def walidacja_wyniku(podana_wartosc):
 
     # print(f'{podana_wartosc}')
     # Użyj instrukcji warunkowych, aby wypisać: "<wartość> <jednostka> - " oraz "w normie"/"poniżej normy"/"powyżej normy"
-    if podana_wartosc > gorna_granica:
+    if wartosc > gorna_granica:
         wynik = 'powyżej normy'
-    elif podana_wartosc >= dolna_granica:
+    elif wartosc >= dolna_granica:
         wynik = 'w normie'
     else:
         wynik = 'poniżej normy'
 
-    print(f'{podana_wartosc} {jedn} - {wynik}')
+    print(f'{wartosc} {jedn} - {wynik}')
