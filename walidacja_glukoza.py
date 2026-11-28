@@ -15,12 +15,16 @@ def wprowadzenie_danej():
         return None
 
 def walidacja_wyniku(wartosc, jedn=''):
-    if wartosc > 30 or jedn == 'mg/dl':
-        jedn = 'mg/dl'
+    if not jedn:
+        if wartosc > 30:
+            jedn = 'mg/dl'
+        else:
+            jedn = 'mmol/l'
+
+    if jedn == 'mg/dl':
         dolna_granica = 70
         gorna_granica = 100
-    elif jedn == 'mmol/l':
-        jedn = 'mmol/l'
+    else:
         dolna_granica = 3.9
         gorna_granica = 5.6
 
