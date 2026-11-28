@@ -35,9 +35,9 @@ def walidacja_wyniku(wartosc):
 
     return jedn, wynik
 
-
-wprowadzona_wartosc = wprowadzenie_danej()
-if wprowadzona_wartosc is None:
-    exit()
-jednostka, wynik_walidacji = walidacja_wyniku(wprowadzona_wartosc)
-print(f'{wprowadzona_wartosc} {jednostka} - {wynik_walidacji}')
+def main():
+    wprowadzona_wartosc = wprowadzenie_danej()
+    if wprowadzona_wartosc is None:
+        exit()
+    jednostka, wynik_walidacji = walidacja_wyniku(wprowadzona_wartosc)
+    print(f'{wprowadzona_wartosc} {jednostka} - {wynik_walidacji}')
