@@ -7,7 +7,7 @@ def wczytaj_csv(plik):
         return list(reader)
 
 def zapisz_csv(nazwa_pliku, dane):
-    with open(nazwa_pliku, 'w', encoding='utf-8-sig') as f:
+    with open(nazwa_pliku, 'w', newline='', encoding='utf-8-sig') as f:
         writer = csv.DictWriter(f,fieldnames=dane[0].keys())
         writer.writeheader()
         writer.writerows(dane)
