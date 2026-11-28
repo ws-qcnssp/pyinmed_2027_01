@@ -33,10 +33,11 @@ def walidacja_wyniku(wartosc):
     else:
         wynik = 'poniżej normy'
 
-    print(f'{wartosc} {jedn} - {wynik}')
+    return jedn, wynik
 
 
 wprowadzona_wartosc = wprowadzenie_danej()
 if wprowadzona_wartosc is None:
     exit()
 walidacja_wyniku(wprowadzona_wartosc)
+print(f'{wprowadzona_wartosc} {jedn} - {wynik}')
