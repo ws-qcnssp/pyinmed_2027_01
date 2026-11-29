@@ -20,7 +20,7 @@ def test_login(strona: Page):
     # przejscie do strony
     strona.goto(URL)
 
-    
+
 
 
 def main():
@@ -28,7 +28,7 @@ def main():
         przegladarka, kontekst = start_pw(pw)
         strona = kontekst.new_page()
         # wykonujemy zadania
-
+        test_login()
         stop_pw(przegladarka, kontekst)
 
 if __name__ == '__main__':
