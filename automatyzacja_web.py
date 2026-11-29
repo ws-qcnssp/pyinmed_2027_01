@@ -17,6 +17,10 @@ def stop_pw(przegladarka: Browser, kontekst: BrowserContext):
         przegladarka.close()
 
 def test_login(strona: Page):
+    # przejscie do strony
+    strona.goto(URL)
+
+    
 
 
 def main():
