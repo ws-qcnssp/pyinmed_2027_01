@@ -28,7 +28,7 @@ def main():
         przegladarka, kontekst = start_pw(pw)
         strona = kontekst.new_page()
         # wykonujemy zadania
-        test_login()
+        test_login(strona)
         stop_pw(przegladarka, kontekst)
 
 if __name__ == '__main__':
