@@ -33,7 +33,6 @@ def test_login(strona: Page):
     strona.locator('a[href*=logout]').click()
     if 'You logged out of the secure area!' in alert.inner_text():
             print('Test wylogowania -> sukces!')
-    sleep(3)
 
 
 def test_pobieranie(strona: Page):
