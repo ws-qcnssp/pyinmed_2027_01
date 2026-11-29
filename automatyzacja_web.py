@@ -23,8 +23,6 @@ def test_login(strona: Page):
     sleep(3)
 
 
-
-
 def main():
     with sync_playwright() as pw:
         przegladarka, kontekst = start_pw(pw)
