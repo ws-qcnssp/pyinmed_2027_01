@@ -15,3 +15,14 @@ def stop_pw(przegladarka: Browser, kontekst: BrowserContext):
     kontekst.close()
     if przegladarka:
         przegladarka.close()
+
+def main():
+    with sync_playwright() as pw:
+        przegladarka, kontekst = start_pw(pw)
+        strona = kontekst.new_page()
+        # wykonujemy zadania
+        
+        stop_pw(przegladarka, kontekst)
+
+if __name__ == '__main__':
+    main()
