@@ -11,3 +11,7 @@ def start_pw(pw: Playwright):
     kontekst = przegladarka.new_context()
     return przegladarka, kontekst
 
+def stop_pw(przegladarka: Browser, kontekst: BrowserContext):
+    kontekst.close()
+    if przegladarka:
+        przegladarka.close()
