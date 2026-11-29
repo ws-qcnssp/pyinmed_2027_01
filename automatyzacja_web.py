@@ -35,12 +35,17 @@ def test_login(strona: Page):
     sleep(3)
 
 
+def test_pobieranie(strona: Page):
+    strona.goto(URL+'/download')
+    
+
 def main():
     with sync_playwright() as pw:
         przegladarka, kontekst = start_pw(pw)
         strona = kontekst.new_page()
         # wykonujemy zadania
         test_login(strona)
+        test_pobieranie(strona)
         stop_pw(przegladarka, kontekst)
 
 if __name__ == '__main__':
