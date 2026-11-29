@@ -1,5 +1,6 @@
 from playwright.sync_api import sync_playwright
 from playwright.sync_api import Page, Playwright, Browser, BrowserContext
+from time import sleep
 
 URL = 'https://the-internet.herokuapp.com'
 
@@ -19,6 +20,7 @@ def stop_pw(przegladarka: Browser, kontekst: BrowserContext):
 def test_login(strona: Page):
     # przejscie do strony
     strona.goto(URL)
+    sleep(3)
 
 
 
