@@ -42,6 +42,8 @@ def test_pobieranie(strona: Page):
         strona.locator('a[href*=txt]').nth(0).click()
         download = download_info.value
         download.save_as('probka.txt')
+    if os.path.exists('probka.txt'):
+        print('Test pobierania = sukces!')
     
 
 def main():
