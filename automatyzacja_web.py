@@ -37,8 +37,11 @@ def test_login(strona: Page):
 
 def test_pobieranie(strona: Page):
     strona.goto(URL+'/download')
-    with strona.expect_download() as download:
-        strona.locator('a[href*=txt]')
+    with strona.expect_download() as download_info:
+        strona.locator('a[href*=txt]').nth(0).click()
+        download = download_info.value
+        download.save_as('probka.txt')
+    
 
 def main():
     with sync_playwright() as pw:
