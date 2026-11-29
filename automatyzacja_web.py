@@ -20,7 +20,7 @@ def stop_pw(przegladarka: Browser, kontekst: BrowserContext):
 def test_login(strona: Page):
     # przejscie do strony
     strona.goto(URL)
-    sleep(3)
+    strona.get_by_role('link', name='Form Authentication').click()
 
 
 def main():
