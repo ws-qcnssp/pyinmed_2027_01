@@ -22,6 +22,7 @@ def test_login(strona: Page):
     strona.goto(URL)
     strona.get_by_role('link', name='Form Authentication').click()
     strona.locator('input[id=username]').fill('tomsmith')
+    # to jest miejsce na użycie zmiennej środowiskowej w rzeczywistym użyciu
     strona.locator('input[id=password]').fill('SuperSecretPassword!')
     sleep(3)
 
