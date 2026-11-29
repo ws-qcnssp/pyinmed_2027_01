@@ -22,6 +22,7 @@ def test_login(strona: Page):
     strona.goto(URL)
     strona.get_by_role('link', name='Form Authentication').click()
     strona.locator('input').fill('tomsmith')
+    sleep(3)
 
 
 def main():
