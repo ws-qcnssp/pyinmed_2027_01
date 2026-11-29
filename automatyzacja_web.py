@@ -24,7 +24,7 @@ def test_login(strona: Page):
     strona.locator('input[id=username]').fill('tomsmith')
     # to jest miejsce na użycie zmiennej środowiskowej w rzeczywistym użyciu
     strona.locator('input[id=password]').fill('SuperSecretPassword!')
-    strona.locator('button[type=submit]')
+    strona.locator('button[type=submit]').click()
     alert = strona.locator('div[id=flash]')
     alert.wait_for(state='visible')
     if 'You logged into a secure area!' in alert.inner_text():
