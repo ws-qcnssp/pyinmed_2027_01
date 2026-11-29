@@ -24,6 +24,7 @@ def test_login(strona: Page):
     strona.locator('input[id=username]').fill('tomsmith')
     # to jest miejsce na użycie zmiennej środowiskowej w rzeczywistym użyciu
     strona.locator('input[id=password]').fill('SuperSecretPassword!')
+    strona.locator('button[type=submit]')
     sleep(3)
 
 
